@@ -1,12 +1,12 @@
 {
   "name": "wppconnect",
   "version": "1.0.0",
-  "description": "Wppconnect Chrome Extension that allows you to send messages in bulk via WhatsApp™ Web",
+  "description": "Wppconnect Chrome Extension that allows you to send messages in bulk via WhatsApp\u2122 Web",
   "main": "index.js",
   "scripts": {
     "watch": "webpack --config webpack/webpack.dev.js --watch --progress",
-    "dev": "tsc --noEmit && webpack --config webpack/webpack.dev.js",
-    "build": "tsc --noEmit && webpack --config webpack/webpack.prod.js",
+    "dev": "node init && tsc --noEmit && webpack --config webpack/webpack.dev.js",
+    "build": "node init && tsc --noEmit && webpack --config webpack/webpack.prod.js",
     "clean": "rimraf dist"
   },
   "author": "wppconnect-team",
@@ -18,6 +18,7 @@
   "dependencies": {
     "@wppconnect/wa-js": "^3.8.1",
     "git": "^0.1.5",
+    "lucide-react": "^0.263.1",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
